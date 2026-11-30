@@ -5,6 +5,10 @@ echo "===================================================="
 echo " Starting kyrrOS Platform Build Suite "
 echo "===================================================="
 
+#0 Run Repo sync to ensure all repos are up to date
+echo "--> Syncing all repos..."
+repo sync
+
 # 1. Export supported LineageOS version environment variables BEFORE breakfast
 echo "--> Exporting LineageOS version environment variables..."
 #export LINEAGE_VERSION_APPEND="Custom-Edition"

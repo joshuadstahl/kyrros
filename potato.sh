@@ -40,3 +40,4 @@ m bacon
 
 echo "--> Build completed, cleaning up git repos"
 git -C packages/overlays/Lineage checkout -- fonts/etc/fonts_customization.xml
+git -C vendor/lineage checkout -- config/common.mk

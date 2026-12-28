@@ -30,6 +30,11 @@ fi
 # echo "--> Injecting merged fonts_customization.xml into Lineage overlay..."
 # cp -f packages/apps/kyrros/kyrros/fonts/fonts_customization.xml packages/overlays/Lineage/fonts/etc/fonts_customization.xml
 
+echo "--> Erasing default boot animation from Lineage output"
+rm -rf "$ROM_ROOT/out/soong/.intermediates/vendor/lineage/bootanimation/"
+rm -f "$ROM_ROOT/out/target/product/bluejay/product/media/bootanimation"*.zip
+
+
 # 3. Load the LineageOS bluejay target (automatically inherits kyrros.mk)
 echo "--> Loading baseline LineageOS device maps..."
 breakfast bluejay
